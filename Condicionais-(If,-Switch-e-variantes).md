@@ -2,14 +2,18 @@
 
 ## Sintaxe
 
+## Else If, Else
+
 ## Operadores lógicos/Álgebra booleana
 
 ## Evaluation order
 
-## Truquezinhos
-
 ## If como expressão
+
+## Switch
+
+# Quando usar switch?
 
 ## Ifs redundantes em returns?
 
-## Quando usar switch?
+# Ifs legíveis
